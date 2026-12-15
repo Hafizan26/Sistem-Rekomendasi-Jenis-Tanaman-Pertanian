@@ -1,0 +1,445 @@
+{
+  "nama_model": "Gaussian Naive Bayes (Model 3: Pipeline StandardScaler, vs=1e-2)",
+  "algoritma": "Gaussian Naive Bayes (GaussianNB)",
+  "sumber_dataset": {
+    "judul": "Crop Recommendation Dataset",
+    "penulis": "Atharva Ingle (2020)",
+    "platform": "Kaggle",
+    "url": "https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset"
+  },
+  "fitur": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "target": "label",
+  "jumlah_data": 2200,
+  "jumlah_kelas": 22,
+  "sampel_per_kelas": 100,
+  "missing_values": 0,
+  "duplikat": 0,
+  "daftar_kelas": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "rasio_split": "80% Training (1.760 data) : 20% Testing (440 data) — Stratified",
+  "best_var_smoothing": 0.01,
+  "cv_folds": 5,
+  "cv_accuracy": 0.9915,
+  "test_accuracy": 0.9932,
+  "test_precision": 0.9937,
+  "test_recall": 0.9932,
+  "test_f1": 0.9932,
+  "jumlah_uji_benar": 437,
+  "jumlah_uji_total": 440,
+  "statistik_fitur": {
+    "N": {
+      "min": 0.0,
+      "max": 140.0,
+      "mean": 50.55,
+      "median": 37.0,
+      "std": 36.92
+    },
+    "P": {
+      "min": 5.0,
+      "max": 145.0,
+      "mean": 53.36,
+      "median": 51.0,
+      "std": 32.99
+    },
+    "K": {
+      "min": 5.0,
+      "max": 205.0,
+      "mean": 48.15,
+      "median": 32.0,
+      "std": 50.65
+    },
+    "temperature": {
+      "min": 8.83,
+      "max": 43.68,
+      "mean": 25.62,
+      "median": 25.6,
+      "std": 5.06
+    },
+    "humidity": {
+      "min": 14.26,
+      "max": 99.98,
+      "mean": 71.48,
+      "median": 80.47,
+      "std": 22.26
+    },
+    "ph": {
+      "min": 3.5,
+      "max": 9.94,
+      "mean": 6.47,
+      "median": 6.43,
+      "std": 0.77
+    },
+    "rainfall": {
+      "min": 20.21,
+      "max": 298.56,
+      "mean": 103.46,
+      "median": 94.87,
+      "std": 54.96
+    }
+  },
+  "ringkasan_outlier": [
+    {
+      "Fitur": "N",
+      "Q1": 21.0,
+      "Q3": 84.25,
+      "IQR": 63.25,
+      "Batas Bawah": -73.88,
+      "Batas Atas": 179.12,
+      "Jumlah Outlier": 0
+    },
+    {
+      "Fitur": "P",
+      "Q1": 28.0,
+      "Q3": 68.0,
+      "IQR": 40.0,
+      "Batas Bawah": -32.0,
+      "Batas Atas": 128.0,
+      "Jumlah Outlier": 138
+    },
+    {
+      "Fitur": "K",
+      "Q1": 20.0,
+      "Q3": 49.0,
+      "IQR": 29.0,
+      "Batas Bawah": -23.5,
+      "Batas Atas": 92.5,
+      "Jumlah Outlier": 200
+    },
+    {
+      "Fitur": "temperature",
+      "Q1": 22.77,
+      "Q3": 28.56,
+      "IQR": 5.79,
+      "Batas Bawah": 14.08,
+      "Batas Atas": 37.25,
+      "Jumlah Outlier": 86
+    },
+    {
+      "Fitur": "humidity",
+      "Q1": 60.26,
+      "Q3": 89.95,
+      "IQR": 29.69,
+      "Batas Bawah": 15.73,
+      "Batas Atas": 134.48,
+      "Jumlah Outlier": 30
+    },
+    {
+      "Fitur": "ph",
+      "Q1": 5.97,
+      "Q3": 6.92,
+      "IQR": 0.95,
+      "Batas Bawah": 4.54,
+      "Batas Atas": 8.35,
+      "Jumlah Outlier": 57
+    },
+    {
+      "Fitur": "rainfall",
+      "Q1": 64.55,
+      "Q3": 124.27,
+      "IQR": 59.72,
+      "Batas Bawah": -25.02,
+      "Batas Atas": 213.84,
+      "Jumlah Outlier": 100
+    }
+  ],
+  "tabel_eksperimen": [
+    {
+      "Eksperimen": "Model 1 (Tanpa Scaling, vs=1e-2)",
+      "Rasio Split": "80:20",
+      "Preprocessing": "Tanpa Scaling",
+      "var_smoothing": "1e-02",
+      "5-Fold CV Accuracy": 0.9841,
+      "Accuracy": 0.9886,
+      "Precision (Macro)": 0.9897,
+      "Recall (Macro)": 0.9886,
+      "F1-Score (Macro)": 0.9886
+    },
+    {
+      "Eksperimen": "Model 2 (MinMaxScaler, vs=1e-2)",
+      "Rasio Split": "80:20",
+      "Preprocessing": "MinMaxScaler",
+      "var_smoothing": "1e-02",
+      "5-Fold CV Accuracy": 0.9909,
+      "Accuracy": 0.9909,
+      "Precision (Macro)": 0.9917,
+      "Recall (Macro)": 0.9909,
+      "F1-Score (Macro)": 0.9909
+    },
+    {
+      "Eksperimen": "Model 3 (StandardScaler, vs=1e-2)",
+      "Rasio Split": "80:20",
+      "Preprocessing": "StandardScaler",
+      "var_smoothing": "1e-02",
+      "5-Fold CV Accuracy": 0.9915,
+      "Accuracy": 0.9932,
+      "Precision (Macro)": 0.9937,
+      "Recall (Macro)": 0.9932,
+      "F1-Score (Macro)": 0.9932
+    }
+  ],
+  "kesalahan_uji": [
+    {
+      "N": 83,
+      "P": 60,
+      "K": 36,
+      "temperature": 25.6,
+      "humidity": 80.15,
+      "ph": 6.9,
+      "rainfall": 200.83,
+      "Aktual": "rice",
+      "Prediksi": "jute"
+    },
+    {
+      "N": 67,
+      "P": 43,
+      "K": 39,
+      "temperature": 26.04,
+      "humidity": 84.97,
+      "ph": 6.0,
+      "rainfall": 186.75,
+      "Aktual": "rice",
+      "Prediksi": "jute"
+    },
+    {
+      "N": 99,
+      "P": 56,
+      "K": 17,
+      "temperature": 24.11,
+      "humidity": 73.13,
+      "ph": 6.23,
+      "rainfall": 71.08,
+      "Aktual": "maize",
+      "Prediksi": "cotton"
+    }
+  ],
+  "profil_rata2_kelas": {
+    "apple": {
+      "N": 20.8,
+      "P": 134.22,
+      "K": 199.89,
+      "temperature": 22.63,
+      "humidity": 92.33,
+      "ph": 5.93,
+      "rainfall": 112.65
+    },
+    "banana": {
+      "N": 100.23,
+      "P": 82.01,
+      "K": 50.05,
+      "temperature": 27.38,
+      "humidity": 80.36,
+      "ph": 5.98,
+      "rainfall": 104.63
+    },
+    "blackgram": {
+      "N": 40.02,
+      "P": 67.47,
+      "K": 19.24,
+      "temperature": 29.97,
+      "humidity": 65.12,
+      "ph": 7.13,
+      "rainfall": 67.88
+    },
+    "chickpea": {
+      "N": 40.09,
+      "P": 67.79,
+      "K": 79.92,
+      "temperature": 18.87,
+      "humidity": 16.86,
+      "ph": 7.34,
+      "rainfall": 80.06
+    },
+    "coconut": {
+      "N": 21.98,
+      "P": 16.93,
+      "K": 30.59,
+      "temperature": 27.41,
+      "humidity": 94.84,
+      "ph": 5.98,
+      "rainfall": 175.69
+    },
+    "coffee": {
+      "N": 101.2,
+      "P": 28.74,
+      "K": 29.94,
+      "temperature": 25.54,
+      "humidity": 58.87,
+      "ph": 6.79,
+      "rainfall": 158.07
+    },
+    "cotton": {
+      "N": 117.77,
+      "P": 46.24,
+      "K": 19.56,
+      "temperature": 23.99,
+      "humidity": 79.84,
+      "ph": 6.91,
+      "rainfall": 80.4
+    },
+    "grapes": {
+      "N": 23.18,
+      "P": 132.53,
+      "K": 200.11,
+      "temperature": 23.85,
+      "humidity": 81.88,
+      "ph": 6.03,
+      "rainfall": 69.61
+    },
+    "jute": {
+      "N": 78.4,
+      "P": 46.86,
+      "K": 39.99,
+      "temperature": 24.96,
+      "humidity": 79.64,
+      "ph": 6.73,
+      "rainfall": 174.79
+    },
+    "kidneybeans": {
+      "N": 20.75,
+      "P": 67.54,
+      "K": 20.05,
+      "temperature": 20.12,
+      "humidity": 21.61,
+      "ph": 5.75,
+      "rainfall": 105.92
+    },
+    "lentil": {
+      "N": 18.77,
+      "P": 68.36,
+      "K": 19.41,
+      "temperature": 24.51,
+      "humidity": 64.8,
+      "ph": 6.93,
+      "rainfall": 45.68
+    },
+    "maize": {
+      "N": 77.76,
+      "P": 48.44,
+      "K": 19.79,
+      "temperature": 22.39,
+      "humidity": 65.09,
+      "ph": 6.25,
+      "rainfall": 84.77
+    },
+    "mango": {
+      "N": 20.07,
+      "P": 27.18,
+      "K": 29.92,
+      "temperature": 31.21,
+      "humidity": 50.16,
+      "ph": 5.77,
+      "rainfall": 94.7
+    },
+    "mothbeans": {
+      "N": 21.44,
+      "P": 48.01,
+      "K": 20.23,
+      "temperature": 28.19,
+      "humidity": 53.16,
+      "ph": 6.83,
+      "rainfall": 51.2
+    },
+    "mungbean": {
+      "N": 20.99,
+      "P": 47.28,
+      "K": 19.87,
+      "temperature": 28.53,
+      "humidity": 85.5,
+      "ph": 6.72,
+      "rainfall": 48.4
+    },
+    "muskmelon": {
+      "N": 100.32,
+      "P": 17.72,
+      "K": 50.08,
+      "temperature": 28.66,
+      "humidity": 92.34,
+      "ph": 6.36,
+      "rainfall": 24.69
+    },
+    "orange": {
+      "N": 19.58,
+      "P": 16.55,
+      "K": 10.01,
+      "temperature": 22.77,
+      "humidity": 92.17,
+      "ph": 7.02,
+      "rainfall": 110.47
+    },
+    "papaya": {
+      "N": 49.88,
+      "P": 59.05,
+      "K": 50.04,
+      "temperature": 33.72,
+      "humidity": 92.4,
+      "ph": 6.74,
+      "rainfall": 142.63
+    },
+    "pigeonpeas": {
+      "N": 20.73,
+      "P": 67.73,
+      "K": 20.29,
+      "temperature": 27.74,
+      "humidity": 48.06,
+      "ph": 5.79,
+      "rainfall": 149.46
+    },
+    "pomegranate": {
+      "N": 18.87,
+      "P": 18.75,
+      "K": 40.21,
+      "temperature": 21.84,
+      "humidity": 90.13,
+      "ph": 6.43,
+      "rainfall": 107.53
+    },
+    "rice": {
+      "N": 79.89,
+      "P": 47.58,
+      "K": 39.87,
+      "temperature": 23.69,
+      "humidity": 82.27,
+      "ph": 6.43,
+      "rainfall": 236.18
+    },
+    "watermelon": {
+      "N": 99.42,
+      "P": 17.0,
+      "K": 50.22,
+      "temperature": 25.59,
+      "humidity": 85.16,
+      "ph": 6.5,
+      "rainfall": 50.79
+    }
+  }
+}

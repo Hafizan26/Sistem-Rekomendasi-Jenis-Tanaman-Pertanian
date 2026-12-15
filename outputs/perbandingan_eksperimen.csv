@@ -1,0 +1,4 @@
+Eksperimen,Rasio Split,Preprocessing,var_smoothing,5-Fold CV Accuracy,Accuracy,Precision (Macro),Recall (Macro),F1-Score (Macro)
+"Model 1 (Tanpa Scaling, vs=1e-2)",80:20,Tanpa Scaling,1e-02,0.9841,0.9886,0.9897,0.9886,0.9886
+"Model 2 (MinMaxScaler, vs=1e-2)",80:20,MinMaxScaler,1e-02,0.9909,0.9909,0.9917,0.9909,0.9909
+"Model 3 (StandardScaler, vs=1e-2)",80:20,StandardScaler,1e-02,0.9915,0.9932,0.9937,0.9932,0.9932
